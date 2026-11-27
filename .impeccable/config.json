@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "site/src/index.html"
+        ],
+        "createdAt": "2026-11-27T11:03:55.893Z",
+        "reason": "agent decided: sizes come from tokens.css via style.css (h1 --text-display up to 5.25rem, h2 up to 3.5rem, body 1rem); rendered screenshots show a clear hierarchy, so the hook can't see the imported tokens"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "site/src/privacy.html"
+        ],
+        "createdAt": "2026-11-27T11:03:55.908Z",
+        "reason": "agent decided: sizes come from tokens.css via style.css (h1 --text-display up to 5.25rem, h2 up to 3.5rem, body 1rem); rendered screenshots show a clear hierarchy, so the hook can't see the imported tokens"
+      }
+    ]
+  }
+}

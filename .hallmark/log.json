@@ -1,0 +1,30 @@
+[
+ {
+  "shape": "bento-grid",
+  "theme": "loom",
+  "axes": "light/roman-serif/cool",
+  "hero": "stage",
+  "nav": "slab",
+  "footer": "index-columns",
+  "imagery": "product",
+  "photos": [
+   "user:before",
+   "product:on-model x4",
+   "screens x4"
+  ],
+  "entry": "before-after",
+  "fingerprint": "19b62f",
+  "sections": [
+   "hero",
+   "bento",
+   "rows",
+   "close-band",
+   "footer"
+  ],
+  "signature": "the same leggings on a floor, then worn on the model",
+  "waived": [],
+  "prompt": "Resell Studio website #95",
+  "date": "2026-11-27",
+  "mode": "build"
+ }
+]
