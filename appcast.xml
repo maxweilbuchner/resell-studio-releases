@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:rs="https://maxweilbuchner.github.io/resell-studio-releases/">
+  <channel>
+    <title>Resell Studio</title>
+    <link>https://github.com/maxweilbuchner/resell-studio-releases</link>
+    <description>Resell Studio app updates</description>
+    <language>en</language>
+    <!-- items: newest first, added by scripts/release.sh -->
+  </channel>
+</rss>
