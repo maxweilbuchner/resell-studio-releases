@@ -5,6 +5,57 @@ and the website shows this file.
 
 ## Unreleased
 
+## 0.3.0 (2026-12-09)
+
+- Undoing an import of several photos takes them all back, with their History entry, in one step.
+- A tracking link typed into the Tracking field by hand, instead of pasted, no longer leaves its half-typed beginning
+  stored as the tracking number.
+- The Generate menus' Use Hero Quality item says that holding ⌥ gives the other quality for one photo.
+- The sale summary under a sold item's header shows only while the inspector is hidden, so its values no longer appear twice.
+- Photos added one after another show as one History entry ("Added 3 Photos") instead of one per photo.
+- A sold item's inspector lists Sold For, Sold On, then Paid, in Mark as Sold…'s order, and the empty Tracking field's
+  placeholder is no longer monospaced.
+- A sold item shows its sale under the header: what it sold for and when, and its tracking number, carrier and Open link
+  once shipped. Its Photos tab folds the shot checklist away.
+- Try Again on a failed generation and Generate Background in Studio ▸ Shots show ≈ their cost, like the Generate menu.
+  Kids' items' Generate menu says Mannequin and On Model are "Not available for kids’ clothes", and a batch Full Set
+  names that reason for the kids' items it skips.
+- Empty fields say "Not set" everywhere (Details, Paid, Sold For). An unset carrier is "Automatic" in the inspector as
+  in Mark as Shipped…, naming the carrier read from the number, and dates (Added, Finance's Sold) are numeric like Sold On.
+- Choosing Sold or Shipped for one item (in a Status picker or a card's Set Status) opens Mark as Sold… or Mark as
+  Shipped…, so a sale is always recorded with its price and date. Moving an item back still changes it at once.
+- Sold items' cards say "Needs Shipping", like a draft's next step, so the "N to ship" filter shows why each is there.
+- A listed item's header offers Mark as Sold…, and a sold one's Mark as Shipped…, where a draft shows its next step.
+  Sold and shipped items no longer show the department hint on Photos.
+- Small grey text (dates, costs, SKUs, the history and AI requests in the inspector) is darker in light mode and
+  lighter in dark mode, so it reads at 4.5:1 on every background.
+- Sort, New Item and the search field stay put when you select or deselect items.
+- The menu bar has the item's on-screen commands: Item ▸ Add Photos…, Generate, Review Photos, Copy Listing, Write
+  Listings Manually and Share Photos. View ▸ Sort By, Filter and Ready to List do the same as the toolbar's Sort, the
+  status filter and "N ready to list".
+- Mark as Sold… asks for the sale price (the asking price filled in), the date and, if missing, what you paid. Mark as
+  Shipped… asks for the tracking number or link and the carrier. Both are in the item's status menu, the Item menu
+  and the grid's context menu (for one item), and each is one ⌘Z.
+- Every Generate item shows about what it costs before you click it ("Full Set · 5 Photos · ≈ €0.47"), from the
+  prices in Settings ▸ Costs. A Full Set for several selected items shows the batch total and asks first when it's
+  over €2.
+- Generate menus start with a "Use Hero Quality" checkmark that stays as you set it. Holding ⌥ picks the other
+  quality for a single photo. An item's On Model person is now chosen in Details, beside Department, and each preset
+  ends with "Edit Angles…", which opens Studio ▸ Shots on that preset.
+- An item's header shows the draft's next step, worded as on its card ("Needs Price"). Click it to open the tab
+  where that step is done. The Photos tab says when Mannequin and On Model need a department, with a link to Details.
+- Each draft in the library says what it needs next: Needs Photos, Needs Back Photo, Needs Details, Needs Price,
+  Needs Listing, or Ready to List. "2 ready to list" beside the status filter shows only the drafts that are ready.
+- A draft's header has a Prepare Listing button: one click extracts the details, estimates the price and writes the
+  listings, the same as ⇧⌘L. In a narrow window it shrinks to its symbol.
+- When generated photos wait for review, the Photos tab shows "Review 2" beside the approved count. Click it to
+  approve or reject them one by one, starting with the first one waiting.
+- A long listing title wraps onto a second line instead of being cut off at the field's edge, so a full 80-character
+  eBay title is readable. Line breaks pasted into a title become spaces.
+- The Athletic Women's Model has a fitter, stronger build: muscular shoulders and arms, a small waist, round glutes
+  and strong thighs, so sportswear and fitted pieces show as they look on a trained body. Photos made before keep
+  the earlier model.
+
 ## 0.2.0 (2026-11-27)
 
 - The first launch of this version updates the library for purchase prices, measurements and where items are

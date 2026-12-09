@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- items: newest first, added by scripts/release.sh -->
     <item>
+      <title>Resell Studio 0.3.0</title>
+      <pubDate>Wed, 09 Dec 2026 15:54:45 +0000</pubDate>
+      <sparkle:version>184</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/maxweilbuchner/resell-studio-releases/releases/download/v0.3.0/ResellStudio-0.3.0.zip" sparkle:edSignature="YRQka9UTNsDdZay30GrAHv+sABg0ysQ/AU++NOP/2izZlH4l9KFx2RF5tnRbpuVNRAfOTuBNIDPQrmp7BhX6AQ==" length="10604108" type="application/octet-stream"/>
+      <rs:installer url="https://github.com/maxweilbuchner/resell-studio-releases/releases/download/v0.3.0/ResellStudio-0.3.0.pkg" length="10475895"/>
+    </item>
+    <item>
       <title>Resell Studio 0.2.0</title>
       <pubDate>Fri, 27 Nov 2026 17:45:04 +0000</pubDate>
       <sparkle:version>158</sparkle:version>
