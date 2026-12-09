@@ -5,6 +5,27 @@ and the website shows this file.
 
 ## Unreleased
 
+## 0.4.0 (2026-12-09)
+
+- Finance now opens wide enough to show Profit without scrolling (a window you've sized before keeps its size). To
+  List, To Sell and To Ship are now one Duration column, from the day an item was added; hover it for the split.
+- Mark as Shipped… asks for Fees & Shipping while the item has none, so the posting cost is recorded with the
+  shipment.
+- The Photos tab's Rejected section has Delete All: it deletes every rejected photo at once, in one undo step.
+- A generation the Image Key is rejected for now says "Gemini rejected the Image Key" instead of blaming the API key.
+- Re-reviewing rejected photos in the compare sheet moves on to the next rejected one instead of closing, so several
+  can be rescued in one go.
+- Settings ▸ Gemini takes an optional Image Key. Photos and backgrounds are generated with it, so their cost and quota
+  go to their own Google Cloud project; text work keeps the main key. Without it, nothing changes.
+- Mark as Sold… and a sold item's inspector ask where it sold (Sold Via: Vinted, eBay or Elsewhere). Picking a platform
+  ends the item's listing there, so "Still listed on …" warns only about the others, and the export carries `sold_platform`.
+- A sold item's inspector has a Fees & Shipping field for what the sale cost you. Finance takes it off Profit,
+  shows it as a column and in the totals, and the export carries it as `fees_shipping`.
+- With All Items showing, the library lists drafts first, then listed, sold and shipped items, each group in the
+  order picked under Sort.
+- Rejected generated photos move out of the Photos tab's Generated grid into a collapsed "Rejected" section below
+  it, which shows how many there are. Opened, its photos can still be compared, reviewed again or deleted.
+
 ## 0.3.0 (2026-12-09)
 
 - Undoing an import of several photos takes them all back, with their History entry, in one step.
