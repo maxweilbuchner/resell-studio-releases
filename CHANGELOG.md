@@ -5,6 +5,34 @@ and the website shows this file.
 
 ## Unreleased
 
+## 0.5.0 (2026-12-10)
+
+- Deleting an item while its photos are generating no longer crashes, and its queued and running jobs stop instead of
+  generating paid photos nobody keeps.
+- Deleting items now asks first ("Delete 3 Items?"), because a delete can't be undone for now: ⌘Z after deleting an
+  item could crash the app.
+- Deleting an item while photos are still importing into it, or while their shots are being recognised, no longer
+  crashes; the import is dropped. An item deleted in one window, or with its project, no longer stays selected in
+  another.
+- When Gemini's rate limit is reached, every queued request now waits for Gemini's retry time instead of only the one
+  that hit it, so a big batch of Full Sets finishes instead of ending in "rate limit" failures.
+- You choose which original photos Share sends: an original's context menu has Include in Share, and a share mark on
+  the tile shows which ones go out. Unchanged photos still follow the old rule.
+- With every photo left out of Share, the Listings tab's Share Photos button stays, disabled, and its tooltip says
+  why. The history names the photo each Include in Share change was for ("Brand Label left out of Share").
+- While Gemini requests run, the toolbar shows Activity with the batch's progress. It opens a list of every waiting and
+  running request by item, says when a rate limit has paused the queue and for how long, and cancels one item's
+  requests or all of them.
+- When Gemini's quota is used up for longer than 10 minutes (such as the daily quota), requests now fail right away
+  with the rate-limit message instead of waiting for hours, and one rate limit never pauses the queue longer than 10
+  minutes.
+- Window ▸ Activity opens the same list from the menu bar while requests run. The list is only as tall as its rows, and
+  its header no longer says "0 running" or "0 waiting".
+- A rate limit whose retry time Gemini sends as something unreadable (such as "inf") no longer crashes the app; the
+  queue pauses for a minute instead.
+- A request that fails because Gemini's quota is used up for longer than 10 minutes now says "Gemini's quota is used
+  up. Try again later." instead of telling you to try again in a minute.
+
 ## 0.4.0 (2026-12-09)
 
 - Finance now opens wide enough to show Profit without scrolling (a window you've sized before keeps its size). To
