@@ -5,6 +5,13 @@ and the website shows this file.
 
 ## Unreleased
 
+## 0.5.1 (2026-12-11)
+
+- Deleted items can be brought back with Edit ▸ Undo (⌘Z), with their photos, details, listings and history; deleting a
+  project can be undone too. Deleting still asks first.
+- Undoing the delete of an item whose photos were generating lists those photos under Generated as "Cancelled when the
+  item was deleted", with Try Again; its AI Requests show them as cancelled. Nothing restarts or is charged on its own.
+
 ## 0.5.0 (2026-12-10)
 
 - Deleting an item while its photos are generating no longer crashes, and its queued and running jobs stop instead of
