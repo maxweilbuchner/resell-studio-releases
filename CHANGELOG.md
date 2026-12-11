@@ -5,6 +5,12 @@ and the website shows this file.
 
 ## Unreleased
 
+## 0.5.2 (2026-12-11)
+
+- Details and listings can run on Anthropic's Claude models: add an Anthropic API key in Settings ▸ AI and pick the
+  provider and model for each task under AI Models. Price search and photos keep using Gemini, and nothing switches
+  until you pick it.
+
 ## 0.5.1 (2026-12-11)
 
 - Deleted items can be brought back with Edit ▸ Undo (⌘Z), with their photos, details, listings and history; deleting a
