@@ -5,6 +5,12 @@ and the website shows this file.
 
 ## Unreleased
 
+## 0.5.3 (2026-12-12)
+
+- With two library windows open, Edit ▸ Undo (⌘Z) undoes the changes and deletes made in the window you're in.
+- Listing descriptions no longer mention the price, which belongs in the marketplace's own price field. Drafts
+  written before keep their text until they are written again.
+
 ## 0.5.2 (2026-12-11)
 
 - Details and listings can run on Anthropic's Claude models: add an Anthropic API key in Settings ▸ AI and pick the
