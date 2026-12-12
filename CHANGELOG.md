@@ -5,6 +5,10 @@ and the website shows this file.
 
 ## Unreleased
 
+## 0.5.4 (2026-12-12)
+
+- Details and listings written with Claude ask for their fields in the same order every time, as they do with Gemini.
+
 ## 0.5.3 (2026-12-12)
 
 - With two library windows open, Edit ▸ Undo (⌘Z) undoes the changes and deletes made in the window you're in.
